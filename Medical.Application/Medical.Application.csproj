@@ -19,8 +19,4 @@
     <ProjectReference Include="..\Medical.Domain\Medical.Domain.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="NewFolder\" />
-  </ItemGroup>
-
 </Project>

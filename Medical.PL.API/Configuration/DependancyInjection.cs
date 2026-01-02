@@ -8,8 +8,7 @@ namespace Medical.PL.API.Configuration
         public static IServiceCollection AddAPIService(this IServiceCollection services , IConfiguration configuration)
         {
             services.AddDbContext<ApplicationDBContext>(options =>
-                options.UseSqlServer(configuration.GetConnectionString("DefaultConnection")));
-
+             options.UseSqlServer(configuration.GetConnectionString("DefaultConnection")));
             return services;
         }
     }

@@ -7,8 +7,9 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 
 builder.Services.AddApplicationService();
-builder.Services.AddInfrustructureService();
+builder.Services.AddInfrustructureService(builder.Configuration);
 builder.Services.AddAPIService(builder.Configuration);
+builder.Services.AddJwtConfiguration(builder.Configuration);
 
 
 builder.Services.AddControllers();
@@ -31,6 +32,8 @@ app.UseSwagger();
 app.UseSwaggerUI();
 
 app.UseHttpsRedirection();
+
+app.UseAuthentication();
 
 app.UseAuthorization();
 

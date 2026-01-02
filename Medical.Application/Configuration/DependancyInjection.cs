@@ -17,6 +17,9 @@ namespace Medical.Application.Configuration
         {
             services.AddScoped<IAppointmentService, AppointmentService>();
             services.AddAutoMapper(typeof(AppointmentProfile).Assembly);
+            services.AddScoped<ITokenService, TokenService>();
+            services.AddScoped<IAuthService, AuthService>();
+           
 
             return services;
         }

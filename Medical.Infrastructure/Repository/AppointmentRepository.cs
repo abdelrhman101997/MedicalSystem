@@ -21,5 +21,6 @@ namespace Medical.Infrastructure.Repository
             _context.Appointments.Add(entity);
            await _context.SaveChangesAsync();
         }
+       
     }
 }

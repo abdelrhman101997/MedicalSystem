@@ -1,4 +1,7 @@
 ﻿using Medical.Domain.Entity;
+using Medical.Infrastructure.Prsistance.Models;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
@@ -8,7 +11,7 @@ using System.Threading.Tasks;
 
 namespace Medical.Infrastructure.Prsistance.Data
 {
-    public class ApplicationDBContext : DbContext
+    public class ApplicationDBContext : IdentityDbContext<ApplicationUser, ApplicationRole, string>
     {
         public ApplicationDBContext(DbContextOptions<ApplicationDBContext> options)
         : base(options)
